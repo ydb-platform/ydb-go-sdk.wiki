@@ -4,3 +4,22 @@
 1. Support for sqlx.StructScan() in Go SDK
   Add support for sqlx.StructScan() from github.com/jmoiron/sqlx to Go SDK.
   Mentor: Aleksei Miasnikov (https://github.com/asmyasnikov)
+1. PR to https://github.com/pingcap/go-ycsb for support YDB 
+  Mentor: Aleksei Miasnikov (https://github.com/asmyasnikov)
+1. PR to https://github.com/go-gorm/gorm for support YDB
+  Mentor: Aleksei Miasnikov (https://github.com/asmyasnikov)
+1. PR to https://github.com/golang-migrate/migrate (migrate tool) for support YDB
+  Mentor: Aleksei Miasnikov (https://github.com/asmyasnikov)
+1. PR to https://gitea.com/xorm/xorm (ORM) for support YDB
+  Mentor: Aleksei Miasnikov (https://github.com/asmyasnikov)
+1. PR to https://github.com/Masterminds/squirrel (SQL query builder) for support YDB
+  Mentor: Aleksei Miasnikov (https://github.com/asmyasnikov)
+1. PR to https://github.com/pressly/goose (migrate tool) for support YDB
+  Mentor: Aleksei Miasnikov (https://github.com/asmyasnikov)
+1. PR to https://github.com/kyleconroy/sqlc (SQL query builder) for support YDB
+  Mentor: Aleksei Miasnikov (https://github.com/asmyasnikov)
+1. PR to https://github.com/grafana/grafana (visualization tool)  for support YDB as storage
+  Depends on XORM
+  Mentor: Aleksei Miasnikov (https://github.com/asmyasnikov)
+1. PR to https://github.com/cloudquery/plugin-sdk (SQL adapter) for support YDB
+  Mentor: Aleksei Miasnikov (https://github.com/asmyasnikov)
