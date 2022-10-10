@@ -4,11 +4,13 @@
 
   Mentor: [Aleksei Miasnikov](https://github.com/asmyasnikov)
 
-- ✅ ~~Support for sqlx.StructScan() in Go SDK
+- ✅ ~~Support for sqlx.StructScan() in Go SDK~~
   
-  Add support for sqlx.StructScan() from github.com/jmoiron/sqlx to Go SDK.
+  ~~Add support for sqlx.StructScan() from github.com/jmoiron/sqlx to Go SDK.~~
   
-  Mentor: [Aleksei Miasnikov](https://github.com/asmyasnikov)~~ (works fine with github.com/jmoiron/sqlx with current database/sql driver for YDB)
+  ~~Mentor: [Aleksei Miasnikov](https://github.com/asmyasnikov)~~ 
+
+  (works fine with github.com/jmoiron/sqlx with current database/sql driver for YDB)
 
 - 🔒 (WIP, [asmyasnikov](https://github.com/asmyasnikov)) PR to https://github.com/pingcap/go-ycsb for support YDB 
   
