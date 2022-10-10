@@ -1,4 +1,4 @@
-- 🔲 (WIP, [Ri7ay](https://github.com/Ri7ay)) Support for Coordination service in Go SDK
+- 🔒 (WIP, [Ri7ay](https://github.com/Ri7ay)) Support for Coordination service in Go SDK
 
   YDB has a Coordination Service which allow your client application to elect a leader via distributed lock (similar to ZooKeeper). The task is about to adding support for Coordination Service to Go SDK.
 
@@ -10,11 +10,11 @@
   
   Mentor: [Aleksei Miasnikov](https://github.com/asmyasnikov)~~ (works fine with github.com/jmoiron/sqlx with current database/sql driver for YDB)
 
-- 🔲 (WIP, [asmyasnikov](https://github.com/asmyasnikov)) PR to https://github.com/pingcap/go-ycsb for support YDB 
+- 🔒 (WIP, [asmyasnikov](https://github.com/asmyasnikov)) PR to https://github.com/pingcap/go-ycsb for support YDB 
   
   Mentor: [Aleksei Miasnikov](https://github.com/asmyasnikov)
 
-- 🔲 (WIP, [asmyasnikov](https://github.com/asmyasnikov)) PR to https://github.com/go-gorm/gorm for support YDB
+- 🔒 (WIP, [asmyasnikov](https://github.com/asmyasnikov)) PR to https://github.com/go-gorm/gorm for support YDB
 
 - 🔲 PR to https://github.com/golang-migrate/migrate (migrate tool) for support YDB
   
