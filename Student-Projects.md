@@ -34,5 +34,6 @@
 
 🔲 Structured logger https://github.com/ydb-platform/ydb-go-sdk/issues/364 for implements single time trace callbacks and use in all log-adapters (ydb-go-sdk-zap, ydb-go-sdk-zerolog, ydb-go-sdk-logrus, arcadia/core/log, etc.).
     Mentor: [Aleksei Miasnikov](https://github.com/asmyasnikov)
+
 🔲 Implementation of [opentelemetry trace adapter](https://github.com/ydb-platform/ydb-go-sdk-opentelemetry) simular [ydb-go-sdk-opentracing](https://github.com/ydb-platform/ydb-go-sdk-opentracing) adapter
     Mentor: [Aleksei Miasnikov](https://github.com/asmyasnikov)
