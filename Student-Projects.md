@@ -1,5 +1,7 @@
 🔲 (WIP, [Ri7ay](https://github.com/Ri7ay)) Support for Coordination service in Go SDK
+
   YDB has a Coordination Service which allow your client application to elect a leader via distributed lock (similar to ZooKeeper). The task is about to adding support for Coordination Service to Go SDK.
+
   Mentor: [Aleksei Miasnikov](https://github.com/asmyasnikov)
 
 ✅ ~~Support for sqlx.StructScan() in Go SDK
