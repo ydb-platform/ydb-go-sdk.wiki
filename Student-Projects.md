@@ -3,7 +3,11 @@
   YDB has a Coordination Service which allow your client application to elect a leader via distributed lock (similar to ZooKeeper). The task is about to adding support for Coordination Service to Go SDK.
 
   Mentor: [Aleksei Miasnikov](https://github.com/asmyasnikov)
+- 🔒 [xopoww](https://github.com/xopoww) Cache for TLS certificates.
 
+  Related issue: https://github.com/ydb-platform/ydb-go-sdk/issues/272
+
+  Mentor: [Aleksei Miasnikov](https://github.com/asmyasnikov)
 - ✅ ~~Support for sqlx.StructScan() in Go SDK~~
   
   ~~Add support for sqlx.StructScan() from github.com/jmoiron/sqlx to Go SDK.~~
