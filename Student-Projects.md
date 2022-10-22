@@ -4,11 +4,11 @@
 
   Mentor: [Aleksei Miasnikov](https://github.com/asmyasnikov)
 
-- ✅ [xopoww](https://github.com/xopoww) Cache for TLS certificates.
+- ✅ [xopoww](https://github.com/xopoww) ~~Cache for TLS certificates.~~
 
-  Related issue: https://github.com/ydb-platform/ydb-go-sdk/issues/272
+  ~~Related issue: https://github.com/ydb-platform/ydb-go-sdk/issues/272~~
 
-  Mentor: [Aleksei Miasnikov](https://github.com/asmyasnikov)
+  ~~Mentor: [Aleksei Miasnikov](https://github.com/asmyasnikov)~~
 
 - 🔒 (WIP, [xopoww](https://github.com/xopoww)) Implementation of structural logger of internal SDK's events. 
 
