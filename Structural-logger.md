@@ -7,7 +7,7 @@
 
 1. A lot of methods for fundamental types seems scary. But I think that this amount boilerplate will be in adapter either way. If we were to create some `type Field struct {...}` in SDK, the logic of type-specific marshaling would just go into `Log` method:
 ```go
-func (l *logger) Log(lvl Level, msg string, fields ...Field) {
+func (l *logger) Log(lvl Level, msg string, fields []Field) {
     for _, f := range fields {
         switch f.Type {
         // very big switch block with some limited number of cases and default
