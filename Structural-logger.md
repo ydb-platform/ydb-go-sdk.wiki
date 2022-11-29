@@ -10,7 +10,7 @@
 func (l *logger) Log(lvl Level, msg string, fields ...Field) {
     for _, f := range fields {
         switch f.Type {
-        // very big switch block with a lot of cases
+        // very big switch block with some limited number of cases and default
         }
     }
 }
