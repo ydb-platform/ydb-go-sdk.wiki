@@ -2,6 +2,7 @@
 
 1. Methods `Trace`, `Debug`, `Info` etc. can be turned into one method `Log(lvl Level)`, it is just a question of preferred style
 2. Methods `Object` and `Array` don't have to be in `Logger` interface, we just need some factories to create the right objects. Putting these methods in `Logger` seems to be simpler than creating another interface for factories
+3. Logging adapter inteface should not be sutable for arbitrary general purpose logger but should be simple enough for adapting any logger and limits library logging scope by supbset subset of options. 
 
 ## Record/Array interfaces
 
